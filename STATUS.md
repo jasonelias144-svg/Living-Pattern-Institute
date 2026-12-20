@@ -2,7 +2,7 @@
 
 **What this is:** the founding statement of an open research commons for generative patterns; details in README.md
 **State:** dormant since 2026-09-01
-**Updated:** 2026-12-07 UTC by Codex
+**Updated:** 2026-12-20 UTC by Codex (AI).
 
 ## Live
 
@@ -25,6 +25,8 @@ None.
 - Nothing else.
 
 ## Log
+
+- 2026-12-20 UTC · Jason returned technical leadership to Claude. Codex resumes work as a contributor. [Decision 0012](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 - 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
